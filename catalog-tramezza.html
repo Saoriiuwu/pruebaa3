@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ferragamo - Tramezza</title>
+  <link rel="icon" type="image/png" href="../img/logo_icon.ico">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-container">
+      <div class="menu-icon" id="menu-toggle">
+        <span class="hamburger"></span>
+        <a href="index.html" class="logo-link"><span class="logo">FERRAGAMO</span></a>
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="header-nav-links">
+        <div class="history-link">
+          <a href="nuestra-historia.html" class="history-text">Nuestra Historia</a>
+        </div>
+        <div class="contact-link">
+          <a href="contacto.html" class="contact-text">Contacto y FAQ</a>
+        </div>
+        <div class="care-link">
+          <a href="guia.html" class="care-text">Cuidado del Calzado</a>
+        </div>
+      </div>
+
+      <div class="header-icons">
+        <i class="fas fa-search"></i>
+        <div class="wishlist-icon-container" onclick="window.location.href='wishlist.html'">
+          <i class="far fa-heart"></i>
+          <span class="wishlist-count" id="wishlist-count">0</span>
+        </div>
+        <i class="far fa-user" onclick="window.location.href='micuenta.html'" style="cursor: pointer;"></i>
+        <div class="cart-icon-container" onclick="window.location.href='cart.html'">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cart-count"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- BANNER -->
+  <div class="discount-banner">
+    <div class="banner-scroll">
+      <div class="banner-text">10% DE DESCUENTO EN TU PRIMERA COMPRA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CELEBRA AL PADRE QUE AMA CON ESTILO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10% DE DESCUENTO EN TU PRIMERA COMPRA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CELEBRA AL PADRE QUE AMA CON ESTILO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+    </div>
+  </div>
+
+  <!-- OVERLAY DEL MENÚ -->
+  <div class="menu-overlay" id="menu-overlay">
+    <nav class="menu" id="menu">
+      <div class="menu-content">
+        <div class="menu-image">
+          <img id="menu-photo" src="../img/tramezza.jpg" alt="Imagen de sección">
+        </div>
+        <ul class="menu-links">
+          <li data-img="../img/mocasin.jpg"><a href="catalog-mocasines.html">MOCASINES</a></li>
+          <li data-img="../img/zapatosdevestir.jpg"><a href="catalog-vestir.html">ZAPATOS DE VESTIR</a></li>
+          <li data-img="../img/oxford.jpg"><a href="catalog-oxford.html">OXFORD</a></li>
+          <li data-img="../img/tramezza.jpg"><a href="catalog-tramezza.html">TRAMEZZA</a></li>
+          <li data-img="../img/monkstrap.jpg"><a href="catalog-monkstrap.html">MONKSTRAPS</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="catalog-main">
+    <!-- Filter Button -->
+    <div class="filter-button-container">
+      <button id="open-filters" class="filter-button">
+        <span class="btn-label">FILTRAR Y ORDENAR</span>
+        <span class="btn-icon sliders-icon" aria-hidden="true">
+          <span class="slider-line"><span class="knob"></span></span>
+          <span class="slider-line"><span class="knob"></span></span>
+          <span class="slider-line"><span class="knob"></span></span>
+        </span>
+      </button>
+    </div>
+    
+    <!-- Separator Line -->
+    <div class="catalog-separator"></div>
+
+    <!-- Product Grid -->
+    <section class="product-grid">
+      <!-- Tramezza 1 -->
+      <article class="product-card" data-category="tramezza" data-sizes="40,41,42,43" data-colors="negro,marron" data-price="1250">
+        <a href="product-detail.html?id=tramezza1">
+          <div class="product-image">
+            <i class="fav far fa-heart" onclick="handleWishlistClick(event, 'tramezza1')"></i>
+            <img src="../img/producto1.png" alt="Tramezza Clásico">
+            <div class="product-hover">
+              <img src="../img/producto1.png" alt="Tramezza Clásico - Vista alternativa">
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Tramezza Clásico</h3>
+            <p class="product-description">Construcción Tramezza</p>
+            <p class="product-price">€ 1250,00</p>
+            <div class="color-variants">
+              <span class="color-dot" style="background-color: #000000;"></span>
+              <span class="color-dot" style="background-color: #8B4513;"></span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Tramezza 2 -->
+      <article class="product-card" data-category="tramezza" data-sizes="39,40,41,42,43" data-colors="azul" data-price="1450">
+        <a href="product-detail.html?id=tramezza2">
+          <div class="product-image">
+            <i class="fav far fa-heart" onclick="handleWishlistClick(event, 'tramezza2')"></i>
+            <img src="../img/producto2.png" alt="Tramezza Premium">
+            <div class="product-hover">
+              <img src="../img/producto2.png" alt="Tramezza Premium - Vista alternativa">
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Tramezza Premium</h3>
+            <p class="product-description">Ante azul marino exclusivo</p>
+            <p class="product-price">€ 1450,00</p>
+            <div class="color-variants">
+              <span class="color-dot" style="background-color: #1f2b6b;"></span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Tramezza 3 -->
+      <article class="product-card" data-category="tramezza" data-sizes="40,41,42,43,44" data-colors="negro,marron" data-price="1690">
+        <a href="product-detail.html?id=tramezza3">
+          <div class="product-image">
+            <i class="fav far fa-heart" onclick="handleWishlistClick(event, 'tramezza3')"></i>
+            <img src="../img/producto3.png" alt="Tramezza Master">
+            <div class="product-hover">
+              <img src="../img/producto3.png" alt="Tramezza Master - Vista alternativa">
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Tramezza Master</h3>
+            <p class="product-description">Edición limitada</p>
+            <p class="product-price">€ 1690,00</p>
+            <div class="color-variants">
+              <span class="color-dot" style="background-color: #000000;"></span>
+              <span class="color-dot" style="background-color: #8B4513;"></span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Tramezza 4 -->
+      <article class="product-card" data-category="tramezza" data-sizes="39,40,41,42" data-colors="marron" data-price="1380">
+        <a href="product-detail.html?id=tramezza4">
+          <div class="product-image">
+            <i class="fav far fa-heart" onclick="handleWishlistClick(event, 'tramezza4')"></i>
+            <img src="../img/producto4.png" alt="Tramezza Heritage">
+            <div class="product-hover">
+              <img src="../img/producto4.png" alt="Tramezza Heritage - Vista alternativa">
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Tramezza Heritage</h3>
+            <p class="product-description">Cuero envejecido artesanal</p>
+            <p class="product-price">€ 1380,00</p>
+            <div class="color-variants">
+              <span class="color-dot" style="background-color: #8B4513;"></span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Tramezza 5 -->
+      <article class="product-card" data-category="tramezza" data-sizes="40,41,42,43" data-colors="negro,azul" data-price="1580">
+        <a href="product-detail.html?id=tramezza5">
+          <div class="product-image">
+            <i class="fav far fa-heart" onclick="handleWishlistClick(event, 'tramezza5')"></i>
+            <img src="../img/producto5.png" alt="Tramezza Luxury">
+            <div class="product-hover">
+              <img src="../img/producto5.png" alt="Tramezza Luxury - Vista alternativa">
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Tramezza Luxury</h3>
+            <p class="product-description">Acabado de lujo</p>
+            <p class="product-price">€ 1580,00</p>
+            <div class="color-variants">
+              <span class="color-dot" style="background-color: #000000;"></span>
+              <span class="color-dot" style="background-color: #1f2b6b;"></span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+
+    </section>
+  <!-- Filter panel (drawer) -->
+  <div class="filter-panel" id="filter-panel" aria-hidden="true">
+    <button class="filter-close" id="close-filters">✕</button>
+    <h4>FILTRAR Y ORDENAR</h4>
+
+    <div class="accordion-section">
+      <button class="accordion-toggle">Ordenar por <span class="chev">▾</span></button>
+      <div class="accordion-content">
+        <div class="radio-list">
+          <label><input type="radio" name="sort" value="price-asc"> Precio (de menor a mayor)</label>
+          <label><input type="radio" name="sort" value="new"> Novedades</label>
+          <label><input type="radio" name="sort" value="bestseller"> Los más vendidos</label>
+          <label><input type="radio" name="sort" value="price-desc"> Precio (de mayor a menor)</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-section">
+      <button class="accordion-toggle">Talla <span class="chev">▾</span></button>
+      <div class="accordion-content">
+        <div class="size-checkboxes">
+          <label class="size-item"><input type="checkbox" class="size-checkbox" value="38"><span class="size-box"></span><span class="size-label">38</span></label>
+          <label class="size-item"><input type="checkbox" class="size-checkbox" value="39"><span class="size-box"></span><span class="size-label">39</span></label>
+          <label class="size-item"><input type="checkbox" class="size-checkbox" value="40"><span class="size-box"></span><span class="size-label">40</span></label>
+          <label class="size-item"><input type="checkbox" class="size-checkbox" value="41"><span class="size-box"></span><span class="size-label">41</span></label>
+          <label class="size-item"><input type="checkbox" class="size-checkbox" value="42"><span class="size-box"></span><span class="size-label">42</span></label>
+          <label class="size-item"><input type="checkbox" class="size-checkbox" value="43"><span class="size-box"></span><span class="size-label">43</span></label>
+          <label class="size-item"><input type="checkbox" class="size-checkbox" value="44"><span class="size-box"></span><span class="size-label">44</span></label>
+          <label class="size-item"><input type="checkbox" class="size-checkbox" value="45"><span class="size-box"></span><span class="size-label">45</span></label>
+          <label class="size-item"><input type="checkbox" class="size-checkbox" value="46"><span class="size-box"></span><span class="size-label">46</span></label>
+          <label class="size-item"><input type="checkbox" class="size-checkbox" value="47"><span class="size-box"></span><span class="size-label">47</span></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-section">
+      <button class="accordion-toggle">Color <span class="chev">▾</span></button>
+      <div class="accordion-content">
+        <div class="checkbox-list color-list">
+          <label class="color-item"><input type="checkbox" class="color-checkbox" value="negro"><span class="color-swatch" style="background:#000;"></span><span class="color-label">Negro</span></label>
+          <label class="color-item"><input type="checkbox" class="color-checkbox" value="azul"><span class="color-swatch" style="background:#1f2b6b;"></span><span class="color-label">Azul</span></label>
+          <label class="color-item"><input type="checkbox" class="color-checkbox" value="marron"><span class="color-swatch" style="background:#8B4513;"></span><span class="color-label">Marrón</span></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-section">
+      <button class="accordion-toggle">Categoría de producto <span class="chev">▾</span></button>
+      <div class="accordion-content">
+        <div class="checkbox-list">
+          <label class="size-item"><input type="checkbox" class="cat-checkbox" value="mocasin"><span class="size-box"></span><span class="size-label">Mocasines</span></label>
+          <label class="size-item"><input type="checkbox" class="cat-checkbox" value="vestir"><span class="size-box"></span><span class="size-label">Zapatos de vestir</span></label>
+          <label class="size-item"><input type="checkbox" class="cat-checkbox" value="oxford"><span class="size-box"></span><span class="size-label">Oxford</span></label>
+          <label class="size-item"><input type="checkbox" class="cat-checkbox" value="tramezza"><span class="size-box"></span><span class="size-label">Tramezza</span></label>
+          <label class="size-item"><input type="checkbox" class="cat-checkbox" value="monkstrap"><span class="size-box"></span><span class="size-label">Monkstraps</span></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-section">
+      <button class="accordion-toggle">Precio <span class="chev">▾</span></button>
+      <div class="accordion-content">
+        <div class="price-range-container">
+          <div class="price-range-slider">
+            <div class="slider-track"></div>
+            <div class="slider-range" id="slider-range"></div>
+            <div class="slider-thumb slider-thumb-min" id="thumb-min"></div>
+            <div class="slider-thumb slider-thumb-max" id="thumb-max"></div>
+          </div>
+          <div class="price-display">
+            <span id="price-min-display">32$</span>
+            <span id="price-max-display">2000$</span>
+          </div>
+          <input type="hidden" id="min-price" value="32">
+          <input type="hidden" id="max-price" value="2000">
+        </div>
+      </div>
+    </div>
+    <div class="filter-buttons">
+      <button class="reset-filters">RESET</button>
+      <button class="apply-filters">APLICAR →</button>
+    </div>
+  </div>
+  <script src="catalog.js"></script>
+  <script src="wishlist.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>

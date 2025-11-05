@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Deseos - Ferragamo</title>
+  <link rel="icon" type="image/png" href="../img/logo_icon.ico">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-container">
+      <div class="menu-icon" id="menu-toggle">
+        <span class="hamburger"></span>
+        <a href="index.html" class="logo-link">
+          <span class="logo">FERRAGAMO</span>
+        </a>
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="header-nav-links">
+        <div class="history-link">
+          <a href="nuestra-historia.html" class="history-text">Nuestra Historia</a>
+        </div>
+        <div class="contact-link">
+          <a href="contacto.html" class="contact-text">Contacto y FAQ</a>
+        </div>
+        <div class="care-link">
+          <a href="guia.html" class="care-text">Cuidado del Calzado</a>
+        </div>
+      </div>
+
+      <div class="header-icons">
+        <i class="fas fa-search"></i>
+        <div class="wishlist-icon-container" onclick="window.location.href='wishlist.html'">
+          <i class="far fa-heart"></i>
+          <span class="wishlist-count" id="wishlist-count">0</span>
+        </div>
+        <i class="far fa-user" onclick="window.location.href='micuenta.html'" style="cursor: pointer;"></i>
+        <div class="cart-icon-container" onclick="window.location.href='cart.html'">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cart-count"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Discount Banner -->
+  <div class="discount-banner">
+    <div class="banner-scroll">
+      <div class="banner-text">10% DE DESCUENTO EN TU PRIMERA COMPRA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CELEBRA AL PADRE QUE AMA CON ESTILO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10% DE DESCUENTO EN TU PRIMERA COMPRA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CELEBRA AL PADRE QUE AMA CON ESTILO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+    </div>
+  </div>
+
+  <!-- OVERLAY DEL MENÚ -->
+  <div class="menu-overlay" id="menu-overlay">
+    <nav class="menu" id="menu">
+      <div class="menu-content">
+        <button class="close-menu" onclick="toggleMenu()">&times;</button>
+        <ul class="menu-list">
+          <li><a href="index.html">INICIO</a></li>
+          <li><a href="catalog.html">TODOS LOS PRODUCTOS</a></li>
+          <li><a href="catalog-oxford.html">OXFORD</a></li>
+          <li><a href="catalog-mocasines.html">MOCASINES</a></li>
+          <li><a href="catalog-monkstrap.html">MONK STRAP</a></li>
+          <li><a href="catalog-tramezza.html">TRAMEZZA</a></li>
+          <li><a href="catalog-vestir.html">ZAPATOS DE VESTIR</a></li>
+          <li><a href="wishlist.html">LISTA DE DESEOS</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <main class="wishlist-main">
+    <div class="wishlist-container">
+      <div class="wishlist-header">
+        <h1>Lista de Deseos</h1>
+        <p>Tus productos favoritos</p>
+      </div>
+      
+      <div class="wishlist-empty" id="wishlist-empty" style="display: none;">
+        <div class="empty-state">
+          <i class="far fa-heart"></i>
+          <h2>Tu lista de deseos está vacía</h2>
+          <p>Descubre nuestros productos y añade tus favoritos aquí</p>
+          <a href="catalog-mocasines.html" class="btn-explore">Explorar Colección</a>
+        </div>
+      </div>
+
+      <section class="wishlist-grid" id="wishlist-products">
+        <!-- Los productos del wishlist se cargarán aquí dinámicamente -->
+      </section>
+    </div>
+  </main>
+
+  <script src="menu.js"></script>
+  <script src="wishlist.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>

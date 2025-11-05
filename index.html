@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ferragamo - Home</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../img/logo_icon.ico">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+  <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-container">
+    <div class="menu-icon" id="menu-toggle">
+      <span class="hamburger"></span>
+      <a href="index.html" class="logo-link">
+        <span class="logo">FERRAGAMO</span>
+      </a>
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="header-nav-links">
+      <div class="history-link">
+        <a href="nuestra-historia.html" class="history-text">Nuestra Historia</a>
+      </div>
+      <div class="contact-link">
+        <a href="contacto.html" class="contact-text">Contacto y FAQ</a>
+      </div>
+      <div class="care-link">
+        <a href="guia.html" class="care-text">Cuidado del Calzado</a>
+      </div>
+    </div>
+
+    <div class="header-icons">
+      <i class="fas fa-search"></i>
+      <div class="wishlist-icon-container" onclick="window.location.href='wishlist.html'">
+        <i class="far fa-heart"></i>
+        <span class="wishlist-count" id="wishlist-count">0</span>
+      </div>
+      <i class="far fa-user" onclick="window.location.href='micuenta.html'" style="cursor: pointer;"></i>
+      <div class="cart-icon-container" onclick="window.location.href='cart.html'">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count" id="cart-count"></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- OVERLAY DEL MENÚ -->
+<div class="menu-overlay" id="menu-overlay">
+  <nav class="menu" id="menu">
+    <div class="menu-content">
+      <div class="menu-image">
+        <img id="menu-photo" src="../img/mocasin.jpg" alt="Imagen de sección">
+      </div>
+      <ul class="menu-links">
+        <li data-img="../img/mocasin.jpg"><a href="catalog-mocasines.html">MOCASINES</a></li>
+        <li data-img="../img/zapatosdevestir.jpg"><a href="catalog-vestir.html">ZAPATOS DE VESTIR</a></li>
+        <li data-img="../img/oxford.jpg"><a href="catalog-oxford.html">OXFORD</a></li>
+        <li data-img="../img/tramezza.jpg"><a href="catalog-tramezza.html">TRAMEZZA</a></li>
+        <li data-img="../img/monkstrap.jpg"><a href="catalog-monkstrap.html">MONKSTRAPS</a></li>
+      </ul>
+    </div>
+  </nav>
+</div>
+
+<!-- HERO VIDEO -->
+<section class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="../video/Ferragamo_portada.mp4" type="video/mp4">
+¿  </video>
+</section>
+
+<!-- BANNER -->
+<section class="banner">
+    <!-- Imagen decorativa debajo -->
+    <div class="banner-fondo"></div>
+
+    <!-- Columna izquierda: slider de imágenes -->
+    <div class="banner-slider">
+      <button class="arrow left" id="prevBtn">&#10094;</button>
+      <div class="slider-container">
+        <img src="../img/modelo1.png" class="active" alt="Modelo 1">
+        <img src="../img/modelo2.png" alt="Modelo 2">
+        <img src="../img/modelo3.png" alt="Modelo 3">
+        <img src="../img/modelo4.png" alt="Modelo 3">
+      </div>
+      <button class="arrow right" id="nextBtn">&#10095;</button>
+    </div>
+
+    <!-- Columna derecha: texto -->
+    <div class="banner-texto">
+      <p class="l1">PORQUE</p>
+      <p class="l1">SU ESTILO</p>
+      <p class="l2">TRASCIENDE</p>
+      <p class="l3">EL TIEMPO</p>
+    </div>
+
+</section>
+
+  <!-- PRODUCTOS -->
+  <section class="productos">
+    <h2>CELEBRA AL HOMBRE QUE INSPIRA CON ELEGANCIA Y</h2>
+    <h3>ZAPATOS</h3>
+    <div class="carrusel">
+      <button id="prev">&#10094;</button>
+      <div class="carrusel-container" id="carrusel">
+        <div class="carrusel-item">
+          <a href="catalog-mocasines.html">
+            <img src="../img/producto1.png" alt="Mocasín"><p>Mocasín</p>
+          </a>
+        </div>
+        <div class="carrusel-item">
+          <a href="catalog-vestir.html">
+            <img src="../img/producto2.png" alt="Zapato de vestir"><p>Zapato de vestir</p>
+          </a>
+        </div>
+        <div class="carrusel-item">
+          <a href="catalog-oxford.html">
+            <img src="../img/producto3.png" alt="Oxford"><p>Oxford</p>
+          </a>
+        </div>
+        <div class="carrusel-item">
+          <a href="catalog-monkstrap.html">
+            <img src="../img/producto4.png" alt="Monkstrap"><p>Monkstrap</p>
+          </a>
+        </div>
+        <div class="carrusel-item">
+          <a href="catalog-tramezza.html">
+            <img src="../img/producto5.png" alt="Tramezza"><p>Tramezza</p>
+          </a>
+        </div>
+      </div>
+      <button id="next">&#10095;</button>
+    </div>
+  </section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+    
+    <!-- Columna 1: Newsletter -->
+    <div class="newsletter">
+      <h3>SUSCRÍBETE A NUESTRA NEWSLETTER</h3>
+      <form>
+        <input type="email" placeholder="E-MAIL" required>
+        <button type="submit">SUSCRIBIRSE</button>
+      </form>
+      <p class="privacy-text">
+        Al registrarte, aceptas nuestra Política de privacidad.<br>
+        Este sitio está protegido por reCAPTCHA y se aplican la Política de privacidad y los Términos de servicio de Google.
+      </p><br>
+
+      <div class="social-icons">
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-tiktok"></i>
+        <i class="fab fa-x-twitter"></i>
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-facebook"></i>
+      </div>
+    </div>
+
+    <!-- Columna 2: Enlaces -->
+    <div class="footer-links">
+      <div class="links-left">
+        <p>Contáctanos</p>
+        <p>Preguntas frecuentes</p>
+        <p>Seguir o devolver tu pedido</p>
+        <p>Envíos</p>
+        <p>Devoluciones y reembolsos</p>
+        <p>Formas de pago</p>
+        <p>Servicios</p>
+        <p>Guía de tallas</p>
+        <p>Encuentra una boutique</p>
+      </div>
+
+      <div class="links-right">
+        <p>Grupo</p>
+        <p>Trabaja en Ferragamo</p>
+        <p>Sostenibilidad</p>
+        <p>Museo</p>
+        <p>Aviso legal y Política de privacidad</p>
+        <p>Configuración de las cookies</p>
+        <p>Protección de la marca</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    2025© Salvatore Ferragamo S.P.A. — P.IVA 02175200480
+  </div>
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+
+    // --- Elementos del menú ---
+    const menuToggle = document.getElementById('menu-toggle');
+    const menuIcon = menuToggle?.querySelector('.hamburger');
+    const header = document.querySelector('.header');
+    const menu = document.getElementById('menu');
+    const overlay = document.querySelector('.menu-overlay');
+    const photo = document.getElementById('menu-photo');
+    const items = document.querySelectorAll('.menu-links li');
+
+    // --- Abrir / cerrar menú ---
+    if (menuToggle && menu && overlay && header && menuIcon) {
+      menuToggle.addEventListener('click', () => {
+        menu.classList.toggle('active');
+        overlay.classList.toggle('active');
+        header.classList.toggle('active');
+        menuIcon.classList.toggle('open');
+      });
+
+      // Cerrar menú si se hace clic fuera
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) {
+          menu.classList.remove('active');
+          overlay.classList.remove('active');
+          header.classList.remove('active');
+          menuIcon.classList.remove('open');
+        }
+      });
+    }
+
+    // --- Hover de items para cambiar imagen ---
+    if (photo && items.length) {
+      const defaultSrc = photo.src; // guardar imagen original
+      items.forEach(item => {
+        const newImg = item.getAttribute('data-img');
+        if (!newImg) return;
+
+        item.addEventListener('mouseenter', () => {
+          photo.src = newImg;
+        });
+
+        item.addEventListener('mouseleave', () => {
+          photo.src = defaultSrc;
+        });
+      });
+    }
+
+    // --- Slider del banner ---
+    const images = document.querySelectorAll('.slider-container img');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    let index = 0;
+
+    function showImage(n) {
+      images.forEach((img, i) => img.classList.toggle('active', i === n));
+    }
+
+    if (images.length > 1) {
+      prevBtn?.addEventListener('click', () => {
+        index = (index > 0) ? index - 1 : images.length - 1;
+        showImage(index);
+      });
+
+      nextBtn?.addEventListener('click', () => {
+        index = (index < images.length - 1) ? index + 1 : 0;
+        showImage(index);
+      });
+    }
+
+    showImage(index); // mostrar primera imagen al cargar
+
+    // --- Carrusel responsive ---
+    const carrusel = document.getElementById('carrusel');
+    const prev = document.getElementById('prev');
+    const next = document.getElementById('next');
+
+    if (carrusel) {
+      const items = carrusel.querySelectorAll('.carrusel-item');
+      let currentIndex = 0;
+
+      const scrollToIndex = (index) => {
+        const itemWidth = items[0].offsetWidth + parseInt(getComputedStyle(items[0]).marginRight);
+        carrusel.scrollTo({
+          left: itemWidth * index,
+          behavior: 'smooth'
+        });
+      };
+
+      next?.addEventListener('click', () => {
+        if (currentIndex < items.length - 1) {
+          currentIndex++;
+        } else {
+          currentIndex = 0; // volver al inicio
+        }
+        scrollToIndex(currentIndex);
+      });
+
+      prev?.addEventListener('click', () => {
+        if (currentIndex > 0) {
+          currentIndex--;
+        } else {
+          currentIndex = items.length - 1; // ir al final
+        }
+        scrollToIndex(currentIndex);
+      });
+    }
+
+  });
+</script>
+<script src="wishlist.js"></script>
+<script src="cart.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Nuestra Historia - Ferragamo</title>
+<link rel="icon" type="image/png" href="../img/logo_icon.ico">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="catalog.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+  /* Reset y tipografía */
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Helvetica Neue", Arial, sans-serif; color:#111; background:#fff; line-height:1.6}
+
+  /* Header styles are now imported from style.css and menu.css */
+  
+  /* Asegurar que los estilos del menú funcionen correctamente */
+  .menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+
+  .menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .menu {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hamburger {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background-color: #333;
+    position: relative;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .hamburger::before,
+  .hamburger::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 2px;
+    background-color: #333;
+    transition: all 0.3s ease;
+  }
+
+  .hamburger::before {
+    top: -8px;
+  }
+
+  .hamburger::after {
+    bottom: -8px;
+  }
+
+  .hamburger.open {
+    background-color: transparent;
+  }
+
+  .hamburger.open::before {
+    transform: rotate(45deg);
+    top: 0;
+  }
+
+  .hamburger.open::after {
+    transform: rotate(-45deg);
+    bottom: 0;
+  }
+
+  /* HERO (imagen grande debajo del header) */
+  .hero{
+    margin-top:0; /* Sin espacio - imagen pegada al header */
+    width:100%;
+    height:calc(100vh - 60px); /* Altura completa menos el header */
+    min-height:520px;
+    display:flex;
+    align-items:flex-end;
+    justify-content:flex-end;
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    color:#fff;
+  }
+
+  .hero .hero-text{
+    padding:28px 48px;
+    text-align:right;
+    backdrop-filter: none;
+  }
+  .hero h2{font-weight:300; font-size:20px; margin-bottom:6px}
+  .hero h1{font-size:46px; font-weight:700; line-height:1; margin:0; background:rgba(248,201,201,0.9); color:#111; display:inline-block; padding:6px 12px}
+
+  /* CONTENEDOR PRINCIPAL */
+  .container{max-width:1200px; margin:0 auto; padding:44px 20px}
+
+  /* SECCIÓN HISTORIA: texto a la izquierda, imagen a la derecha */
+  .historia{
+    display:flex; gap:36px; align-items:flex-start; margin-top:10px; margin-bottom:10px;
+  }
+  .historia .texto{flex:1}
+  .historia h3{font-size:16px; margin-bottom:12px; font-weight:700}
+  .historia p{font-size:15px; text-align:justify; color:#222}
+  .historia .imgwrap{flex:1; text-align:right}
+  .historia .imgwrap img{width:100%; max-width:420px; border-radius:6px; display:inline-block}
+
+  /* VALORES (fondo oscuro) */
+  .valores-section{background:#111; color:#fff; padding:90px 0; margin-top:40px}
+  .valores-container{max-width:1200px; margin:0 auto; padding:0 20px}
+  .valores-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:30px;
+  margin-bottom:20px;
+}
+  .valores-top h2{color:#f8c9c9; font-size:22px; letter-spacing:2px}
+  .valores-grid{
+  display:flex;
+  gap:130px;
+  justify-content:flex-start;
+  flex-wrap:wrap;
+}
+  .valor{background:#fff; color:#111; width:300px; border-radius:4px; overflow:hidden; box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+  .valor img{width:100%; height:200px; object-fit:cover; display:block}
+  .valor .caption{padding:10px 12px; text-transform:uppercase; font-weight:700; font-size:13px; text-align:center}
+  
+
+  /* FRASE con imagen al costado */
+  .frase-wrap{display:flex; gap:60px; align-items:center; padding:60px 20px}
+  .frase-img{flex:0 0 220px}
+  .frase-img img{width:120%; border-radius:6px}
+  .frase-text{flex:1; text-align:left}
+  .frase-text h1{display:inline-block; background:#ffffff00; padding:12px 18px; font-size:28px; font-weight:600}
+
+  /* Footer styles are now imported from style.css */
+
+  /* Pequeñas adaptaciones responsive */
+  @media (max-width:980px){
+    .historia{flex-direction:column-reverse; align-items:center}
+    .historia .imgwrap{text-align:center}
+    .frase-wrap{flex-direction:column; text-align:center}
+    .frase-text{text-align:center}
+    .hero{height:46vh}
+    .hero h1{font-size:32px}
+  }
+  @media (max-width:520px){
+    .valor{width:100%}
+    .newsletter input{width:160px}
+    header{padding:0 14px}
+  }
+
+  /* Menu styles are now imported from menu.css */
+
+</style>
+</head>
+<body>
+
+<!-- OVERLAY DEL MENÚ -->
+<div class="menu-overlay" id="menu-overlay">
+  <nav class="menu" id="menu">
+    <div class="menu-content">
+      <div class="menu-image">
+        <img id="menu-photo" src="../img/mocasin.jpg" alt="Imagen de sección">
+      </div>
+      <ul class="menu-links">
+        <li data-img="../img/mocasin.jpg"><a href="catalog-mocasines.html">MOCASINES</a></li>
+        <li data-img="../img/zapatosdevestir.jpg"><a href="catalog-vestir.html">ZAPATOS DE VESTIR</a></li>
+        <li data-img="../img/oxford.jpg"><a href="catalog-oxford.html">OXFORD</a></li>
+        <li data-img="../img/tramezza.jpg"><a href="catalog-tramezza.html">TRAMEZZA</a></li>
+        <li data-img="../img/monkstrap.jpg"><a href="catalog-monkstrap.html">MONKSTRAPS</a></li>
+      </ul>
+    </div>
+  </nav>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-container">
+    <div class="menu-icon" id="menu-toggle">
+      <span class="hamburger"></span>
+      <a href="index.html" class="logo-link">
+        <span class="logo">FERRAGAMO</span>
+      </a>
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="header-nav-links">
+      <div class="history-link">
+        <a href="nuestra-historia.html" class="history-text">Nuestra Historia</a>
+      </div>
+      <div class="contact-link">
+        <a href="contacto.html" class="contact-text">Contacto y FAQ</a>
+      </div>
+      <div class="care-link">
+        <a href="guia.html" class="care-text">Cuidado del Calzado</a>
+      </div>
+    </div>
+
+    <div class="header-icons">
+      <i class="fas fa-search"></i>
+      <div class="wishlist-icon-container" onclick="window.location.href='wishlist.html'">
+        <i class="far fa-heart"></i>
+        <span class="wishlist-count" id="wishlist-count">0</span>
+      </div>
+      <i class="far fa-user" onclick="window.location.href='micuenta.html'" style="cursor: pointer;"></i>
+      <div class="cart-icon-container" onclick="window.location.href='cart.html'">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count" id="cart-count"></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO: imagen grande justo debajo del header -->
+<section class="hero" id="hero" style="background-image: url('../img/historia.png');">
+  <div class="hero-text">
+  </div>
+</section>
+
+<!-- CONTENIDO PRINCIPAL -->
+<main class="container">
+
+  <!-- HISTORIA: texto + imagen a la derecha -->
+  <section class="historia" id="historia">
+    <div class="texto">
+      <h1>HISTORIA</h1>
+      <p>
+        Nacimos gracias a la pasión y visión de Salvatore Ferragamo, un joven italiano nacido en 1898 en Bonito, al sur de Italia. Desde muy pequeño, Salvatore sintió una profunda fascinación por el arte de crear calzado, y a los 9 años ya había confeccionado su primer par de zapatos. Buscando perfeccionar su talento, estudió la anatomía del pie y viajó a Estados Unidos en la década de 1920. Allí abrió su primera tienda en Hollywood y pronto se ganó el título de "el zapatero de las estrellas", al diseñar zapatos exclusivos para celebridades como Audrey Hepburn, Marilyn Monroe y Greta Garbo.
+        <br><br>
+        En 1927, regresó a Florencia, donde fundó oficialmente nuestra maison Salvatore Ferragamo. Desde entonces, hemos mantenido viva su filosofía: combinar la artesanía italiana, la innovación y el diseño elegante. Durante las décadas de escasez, Ferragamo fue pionero al usar materiales como el corcho, la rafia y el celofán, demostrando que la creatividad no tiene límites. Tras la partida de Salvatore en 1960, su familia continuó con su legado, expandiendo nuestra marca a nuevas líneas de moda, accesorios y fragancias.
+        <br><br>
+        Hoy, Ferragamo sigue siendo sinónimo de excelencia italiana, combinando la tradición artesanal con la innovación contemporánea. Cada par de zapatos cuenta la historia de más de un siglo de pasión, creatividad y compromiso con la calidad excepcional.
+      </p>
+    </div>
+    <div class="imgwrap">
+      <img src="../img/histo.png" alt="Historia de Ferragamo">
+    </div>
+  </section>
+
+</main>
+
+<!-- VALORES: sección con fondo oscuro -->
+<section class="valores-section">
+  <div class="valores-container">
+    <div class="valores-top">
+      <h2>NUESTROS VALORES</h2>
+    </div>
+    
+    <div class="valores-grid">
+      <div class="valor">
+        <img src="../img/calidad.png" alt="Calidad">
+        <div class="caption">CALIDAD</div>
+      </div>
+      <div class="valor">
+        <img src="../img/innovacion.png" alt="Innovación">
+        <div class="caption">INNOVACIÓN</div>
+      </div>
+      <div class="valor">
+        <img src="../img/sostenibilidad.png" alt="Sostenibilidad">
+        <div class="caption">SOSTENIBILIDAD</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FRASE INSPIRADORA -->
+<section class="frase-wrap">
+  <div class="frase-img">
+    <img src="../img/zapatosc.png" alt="Zapatos Ferragamo">
+  </div>
+  <div class="frase-text">
+    <h1>"Crear una obra de arte para los pies"</h1>
+    <p>La visión de Salvatore Ferragamo sigue inspirando cada diseño, cada detalle, cada paso que damos hacia la excelencia.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+    
+    <!-- Columna 1: Newsletter -->
+    <div class="newsletter">
+      <h3>SUSCRÍBETE A NUESTRA NEWSLETTER</h3>
+      <form>
+        <input type="email" placeholder="E-MAIL" required>
+        <button type="submit">SUSCRIBIRSE</button>
+      </form>
+      <p class="privacy-text">
+        Al registrarte, aceptas nuestra Política de privacidad.<br>
+        Este sitio está protegido por reCAPTCHA y se aplican la Política de privacidad y los Términos de servicio de Google.
+      </p><br>
+
+      <div class="social-icons">
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-tiktok"></i>
+        <i class="fab fa-x-twitter"></i>
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-facebook"></i>
+      </div>
+    </div>
+
+    <!-- Columna 2: Enlaces -->
+    <div class="footer-links">
+      <div class="links-left">
+        <p>Contáctanos</p>
+        <p>Preguntas frecuentes</p>
+        <p>Seguir o devolver tu pedido</p>
+        <p>Envíos</p>
+        <p>Devoluciones y reembolsos</p>
+        <p>Formas de pago</p>
+        <p>Servicios</p>
+        <p>Guía de tallas</p>
+        <p>Encuentra una boutique</p>
+      </div>
+
+      <div class="links-right">
+        <p>Grupo</p>
+        <p>Trabaja en Ferragamo</p>
+        <p>Sostenibilidad</p>
+        <p>Museo</p>
+        <p>Aviso legal y Política de privacidad</p>
+        <p>Configuración de las cookies</p>
+        <p>Protección de la marca</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    2025© Salvatore Ferragamo S.P.A. — P.IVA 02175200480
+  </div>
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</footer>
+
+<script src="menu.js"></script>
+<script src="wishlist.js"></script>
+<script src="cart.js"></script>
+<script>
+// Smooth scroll para mejor experiencia
+document.documentElement.style.scrollBehavior = 'smooth';
+
+// Asegurar que el menú funcione después de cargar todo
+document.addEventListener('DOMContentLoaded', function() {
+  console.log('Página Nuestra Historia cargada completamente');
+  
+  // Verificar que todos los elementos necesarios estén presentes
+  const menuToggle = document.getElementById('menu-toggle');
+  const menuOverlay = document.querySelector('.menu-overlay');
+  const menu = document.getElementById('menu');
+  
+  if (menuToggle && menuOverlay && menu) {
+    console.log('Elementos del menú encontrados correctamente');
+  } else {
+    console.error('Algunos elementos del menú no se encontraron:', {
+      menuToggle: !!menuToggle,
+      menuOverlay: !!menuOverlay,
+      menu: !!menu
+    });
+  }
+  
+  // Asegurar que el contador del carrito se actualice correctamente
+  setTimeout(() => {
+    if (window.cartManager) {
+      window.cartManager.updateCartCount();
+    }
+  }, 100);
+});
+</script>
+
+</body>
+</html>

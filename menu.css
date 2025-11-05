@@ -1,0 +1,154 @@
+/* === HEADER === */
+.header {
+    background-color: #fff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1001;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.logo {
+    font-family: 'COPRGTB';
+    font-size: 24px;
+}
+
+/* Anchor wrapper for logo keeps same look */
+.logo-link {
+    color: inherit;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.header-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.header-icons i {
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* === MENU OVERLAY === */
+.menu-overlay {
+    position: fixed;
+    top: 48px;
+    left: 0px;
+    width: auto;
+    height: auto;
+    background-color: rgba(0, 0, 0, 0.95);
+    z-index: 2000;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    padding: 0px 115px 40px 0px;
+}
+
+.menu-overlay.active {
+    display: block;
+    opacity: 1;
+}
+
+.menu {
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.menu-content {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.menu-image {
+    width: 150px;
+    height: 180px;
+    overflow: hidden;
+}
+
+.menu-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.menu-links {
+    list-style: none;
+    text-align: left;
+}
+
+.menu-links li {
+    padding: 6px 0;
+    cursor: pointer;
+}
+
+.menu-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-family: 'COPRGTL', sans-serif;
+    font-size: 1rem;
+    display: block;
+    white-space: nowrap;
+}
+
+.menu-links li:hover a {
+    color: #c49b63;
+}
+
+/* Animación del menú */
+.menu-overlay:not(.active) .menu-content {
+    transform: translateY(-20px);
+    opacity: 0;
+}
+
+.menu-overlay.active .menu-content {
+    transform: translateY(0);
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+
+.menu-image {
+    width: 160px;
+    height: 190px;
+}
+
+.menu-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.menu-links {
+    list-style: none;
+    text-align: left;
+    padding-top: 0px;
+}
+
+.menu-links li {
+    padding: 1px 0;
+}
+
+.menu-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-family: 'COPRGTL', sans-serif;
+    font-size: 1rem;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+.menu-links li a:hover {
+    color: #c49b63;
+}

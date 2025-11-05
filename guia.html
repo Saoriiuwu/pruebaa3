@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Cuidado del Calzado - Ferragamo</title>
+<link rel="icon" type="image/png" href="../img/logo_icon.ico">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="catalog.css">
+<style>
+  /* Reset y tipografía */
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Helvetica Neue", Arial, sans-serif; color:#111; background:#fff; line-height:1.6}
+
+  /* Header styles are now imported from style.css and menu.css */
+
+  /* Hero Section */
+  .guia-hero {
+    position: relative;
+    background: url('../img/guia.png') center/cover no-repeat;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+    margin-top: 0px;
+  }
+
+  .guia-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.0);
+  }
+
+  .guia-hero h1 {
+    position: relative;
+    z-index: 2;
+    font-size: 40px;
+    font-weight: 600;
+    background: rgba(0,0,0,0.6);
+    padding: 15px 25px;
+    border-radius: 8px;
+  }
+
+  /* Contenido Principal */
+  .guia-container {
+  padding:60px 8%;
+  background:#fff;
+  color:#000;
+}
+
+/* ===== GRID DE GUÍAS ===== */
+.guia-grid {
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:40px;
+  justify-items:center;
+  text-align:center;
+}
+
+.guia-grid-2 {
+  display:flex;
+  justify-content:center;
+  gap:60px;
+  margin-top:40px;
+  flex-wrap:wrap;
+}
+
+.guia-item {
+  max-width:300px;
+}
+
+.guia-item h2 {
+  font-size:15px;
+  text-transform:uppercase;
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.guia-item img {
+  width:100%;
+  height:auto;
+  border:1px solid #ccc;
+  margin-bottom:12px;
+}
+
+.guia-item p {
+  font-size: 14px;
+  color: #333;
+  text-align: justify;          
+  line-height: 1.8;             
+  text-justify: inter-word;    
+  hyphens: auto;                
+}
+
+.guia-final {
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  margin-top: 40px;
+  font-weight: 300;
+  text-shadow: 0.5px 0.5px 0 #00000020;
+}
+
+
+@media (max-width:900px){
+  .guia-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:600px){
+  .guia-grid{grid-template-columns:1fr;}
+  .guia-grid-2{flex-direction:column; align-items:center;}
+}
+
+/* Footer styles are now imported from style.css */
+</style>
+</head>
+<body>
+
+<!-- OVERLAY DEL MENÚ -->
+<div class="menu-overlay" id="menu-overlay">
+  <nav class="menu" id="menu">
+    <div class="menu-content">
+      <div class="menu-image">
+        <img id="menu-photo" src="../img/mocasin.jpg" alt="Imagen de sección">
+      </div>
+      <ul class="menu-links">
+        <li data-img="../img/mocasin.jpg"><a href="catalog-mocasines.html">MOCASINES</a></li>
+        <li data-img="../img/zapatosdevestir.jpg"><a href="catalog-vestir.html">ZAPATOS DE VESTIR</a></li>
+        <li data-img="../img/oxford.jpg"><a href="catalog-oxford.html">OXFORD</a></li>
+        <li data-img="../img/tramezza.jpg"><a href="catalog-tramezza.html">TRAMEZZA</a></li>
+        <li data-img="../img/monkstrap.jpg"><a href="catalog-monkstrap.html">MONKSTRAPS</a></li>
+      </ul>
+    </div>
+  </nav>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-container">
+    <div class="menu-icon" id="menu-toggle">
+      <span class="hamburger"></span>
+      <a href="index.html" class="logo-link">
+        <span class="logo">FERRAGAMO</span>
+      </a>
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="header-nav-links">
+      <div class="history-link">
+        <a href="nuestra-historia.html" class="history-text">Nuestra Historia</a>
+      </div>
+      <div class="contact-link">
+        <a href="contacto.html" class="contact-text">Contacto y FAQ</a>
+      </div>
+      <div class="care-link">
+        <a href="guia.html" class="care-text">Cuidado del Calzado</a>
+      </div>
+    </div>
+
+    <div class="header-icons">
+      <i class="fas fa-search"></i>
+      <div class="wishlist-icon-container" onclick="window.location.href='wishlist.html'">
+        <i class="far fa-heart"></i>
+        <span class="wishlist-count" id="wishlist-count">0</span>
+      </div>
+      <i class="far fa-user" onclick="window.location.href='micuenta.html'" style="cursor: pointer;"></i>
+      <div class="cart-icon-container" onclick="window.location.href='cart.html'">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count" id="cart-count"></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="guia-hero">
+</section>
+
+<!-- CONTENIDO PRINCIPAL -->
+<section class="guia-container">
+  <div class="guia-grid">
+    <div class="guia-item">
+      <h2><span class="subtitulo2">1. Limpieza Regular</span></h2>
+
+<img src="1.png" alt="Limpieza regular">
+      <p>Después de cada uso, elimine el polvo o la suciedad con un paño suave y seco. Para materiales delicados como el ante o la gamuza, use un cepillo especial o una esponja seca.</p>
+    </div>
+
+    <div class="guia-item">
+      <h2><span class="subtitulo2">2. Hidratación al cuero</span></h2>
+      <img src="2.png" alt="Hidratación del cuero">
+      <p>El cuero natural necesita nutrición. Aplique periódicamente una crema o bálsamo neutro para cuero, con movimientos circulares y suaves, manteniendo el brillo y la flexibilidad del material.</p>
+    </div>
+
+<style>.subtitulo2 {
+    font-family: 'COPRGTB', sans-serif;
+    font-size: 1rem;
+}</style>
+
+    <div class="guia-item">
+      <h2><span class="subtitulo2">3. Protección contra la Humedad</span></h2>
+      <img src="3.png" alt="Protección contra humedad">
+      <p>Evite exponer los zapatos a la lluvia o al exceso de agua. Si se mojan, deje que se sequen de forma natural, alejados de fuentes de calor directo, y rellénelos con papel para mantener su forma.</p>
+    </div>
+  </div>
+
+  <div class="guia-grid-2">
+    <div class="guia-item">
+      <h2><span class="subtitulo2">4. Conservación y Almacenamiento</span></h2>
+      <img src="4.png" alt="Conservación y almacenamiento">
+      <p>Guarde sus zapatos Ferragamo en un lugar seco y ventilado, dentro de sus bolsas de tela protectoras. Para conservar su estructura, utilice hormas de madera o papel interno.</p>
+    </div>
+
+    <div class="guia-item">
+      <h2><span class="subtitulo2">5. Mantenimiento Profesional</span></h2>
+      <img src="5.png" alt="Mantenimiento profesional">
+      <p>Recomendamos llevar sus zapatos a un servicio de mantenimiento autorizado Ferragamo para cualquier reparación o restauración. Nuestros expertos garantizan el uso de materiales y técnicas originales.</p>
+    </div>
+  </div>
+
+  <div class="guia-final">
+    <h1><span class="subtitulo">CUIDAR SUS ZAPATOS FERRAGAMO ES PROLONGAR SU HISTORIA</span></h1>
+    <h3>CADA DETALLE CUENTA PARA PRESERVAR LA ELEGANCIA Y LA ARTESANÍA QUE NOS DISTINGUE.</h3>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+    
+    <!-- Columna 1: Newsletter -->
+    <div class="newsletter">
+      <h3>SUSCRÍBETE A NUESTRA NEWSLETTER</h3>
+      <form>
+        <input type="email" placeholder="E-MAIL" required>
+        <button type="submit">SUSCRIBIRSE</button>
+      </form>
+      <p class="privacy-text">
+        Al registrarte, aceptas nuestra Política de privacidad.<br>
+        Este sitio está protegido por reCAPTCHA y se aplican la Política de privacidad y los Términos de servicio de Google.
+      </p><br>
+
+      <div class="social-icons">
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-tiktok"></i>
+        <i class="fab fa-x-twitter"></i>
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-facebook"></i>
+      </div>
+    </div>
+
+    <!-- Columna 2: Enlaces -->
+    <div class="footer-links">
+      <div class="links-left">
+        <p>Contáctanos</p>
+        <p>Preguntas frecuentes</p>
+        <p>Seguir o devolver tu pedido</p>
+        <p>Envíos</p>
+        <p>Devoluciones y reembolsos</p>
+        <p>Formas de pago</p>
+        <p>Servicios</p>
+        <p>Guía de tallas</p>
+        <p>Encuentra una boutique</p>
+      </div>
+
+      <div class="links-right">
+        <p>Grupo</p>
+        <p>Trabaja en Ferragamo</p>
+        <p>Sostenibilidad</p>
+        <p>Museo</p>
+        <p>Aviso legal y Política de privacidad</p>
+        <p>Configuración de las cookies</p>
+        <p>Protección de la marca</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    2025© Salvatore Ferragamo S.P.A. — P.IVA 02175200480
+  </div>
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</footer>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const sideMenu = document.getElementById('sideMenu');
+const overlay = document.getElementById('overlay');
+
+function openMenu(){sideMenu.classList.add('open');overlay.classList.add('show');}
+function closeMenu(){sideMenu.classList.remove('open');overlay.classList.remove('show');}
+menuBtn.addEventListener('click',()=>{sideMenu.classList.contains('open')?closeMenu():openMenu();});
+overlay.addEventListener('click',closeMenu);
+</script>
+
+</body>
+</html>
